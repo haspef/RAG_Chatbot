@@ -1,0 +1,55 @@
+{
+  "timestamp": "20251229_165716",
+  "date": "2025-12-29 16:57:16",
+  "title": "Résume le document principal",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Résume le document principal"
+    },
+    {
+      "role": "assistant",
+      "content": "Le document principal traite de l'utilisation des modèles de langage pour effectuer des tâches spécifiques. Voici un résumé des points clés :\n\n1. **Prompt et completion** : Un prompt est un ensemble d'instructions et de contexte passé à un modèle de langage pour réaliser une tâche désirée. La completion est le texte généré en réponse au prompt (8.1).\n2. **Context window** : La mémoire disponible pour le prompt est appelée la fenêtre de contexte. Par exemple, le modèle GPT-4 Turbo a une fenêtre de contexte de 128k, soit environ 300 pages de texte (8.1).\n3. **Prompt engineering** : Il s'agit d'une compétence utile pour améliorer et utiliser efficacement les modèles de langage. Il existe des guides pour la conception de prompts, tels que celui proposé par OpenAI (8.1).\n4. **Retrieval Augmented Generation (RAG)** : Il s'agit d'une technique qui permet de connecter les modèles de langage à des sources de données externes. La RAG peut être utilisée pour intégrer différents types de sources d'information (10.3).\n5. **Architectures RAG** : Il existe différentes implémentations de RAG, notamment la méthode Retriever-Retriever qui utilise un encodeur pour rechercher des entrées pertinentes dans un corpus de documents (10.3).\n\nEn résumé, le document principal présente les concepts de base des modèles de langage, notamment les prompts et les completions, ainsi que les techniques de prompt engineering et de RAG pour améliorer les performances des modèles de langage.",
+      "sources": [
+        {
+          "content": "8.1. Prompt, completion, and prompt engineering\nLLMPrompt Completion\nPrompts involve instructions and context passed to a \nlanguage model to achieve a desired task.\nThe space or memory that is available to the prompt is \ncalled the context window. \n(GPT-4 Turbo : 128k context window ≈ 300 pages of text )A completion refers to the text that is generated \nand returned as a result of  the provided \nprompt/input.\n24GPT-3.5\nGPT-3.5\nTranslate the following text into Arabic and French: \n\"The poor and middle class work to money. The rich \nhave money to work for them. \"Proofread thefollowing text and rewrite thecorrected version :\n\"He didnotdiditshomework .\"\nPrompt (NLP spell -checking task) Completion\n(NLP translation task) \nPrompt engineering:\nPrompt engineering isauseful skill forAIengineers and researchers toimprove and efficiently uselanguage models .\nOpenAI Guide :https ://platform .openai .com/docs/guides/prompt -engineering\nE. Nfaoui      24",
+          "file": "./temp_uploads\\Understanding LLM Comprehensive overview and OpenAI API_Nfaoui (1).pdf"
+        },
+        {
+          "content": "● Devlin , J., Chang, M.W., Lee, K. and Toutanova , K., 2018. Bert: Pre -training of deep bidirectional transformers for language understanding . arXiv preprint arXiv:1810.04805 .\n● Dong, L., Xu, S. and Xu, B., 2018, April. Speech -transformer: a no -recurrence sequence -to-sequence model for speech recognition. In 2018 IEEE international conference on acoustics , speech and signal processing (ICASSP) (pp. 5884 -5888). IEEE.\n● Dosovitskiy , A., Beyer, L., Kolesnikov , A., Weissenborn , D., Zhai, X., Unterthiner , T., Dehghani , M., Minderer , M., Heigold , G., Gelly , S. and Uszkoreit , J., 2020. An image isworth 16x16 words : Transformers for image recognition at scale . arXiv\npreprint arXiv:2010.11929 .\n● Glaese , A., McAleese , N., Trębacz , M., Aslanides , J., Firoiu , V., Ewalds , T., Rauh, M., Weidinger , L., Chadwick, M., Thacker , P. and Campbell -Gillingham, L., 2022. Improving alignment of dialogue agents via targeted human judgements . arXiv\npreprint arXiv:2209.14375 .",
+          "file": "./temp_uploads\\Understanding LLM Comprehensive overview and OpenAI API_Nfaoui (1).pdf"
+        },
+        {
+          "content": "10.3 Retrieval Augmented Generation (RAG)\n*  https://aws.amazon.com/what -is/retrieval -augmented -generation/The conceptual flow of using RAG with LLMs (adapted from *) -(This flow corresponds \nto Zero -Shot Retrieval Augmentation which is a type of Retrieval Augmented LLMs )How to connect LLMs to external data sources ?\n▪There are different implementations of RAG : one of the earliest implementations was proposed in (Lewis et al., 2020) \nRetriever-Retriever :encoders the query and searches forarelevant\nentry inthe corpus ofdocuments .The encoder takes the\nuser's input prompt and encodes itinto aform that can be\nused toquery the data source .Inthe (Lewis etal.,2020 )\npaper, theexternal data isavector store .\n-Step 4:the RAG model augments the user input (or\nprompts) byadding therelevant retrieved data incontext .\nRAG architectures canbeused tointegrate multiple types of\nexternal information sources .You can augment LLMs with\naccess tolocal documents (including private wikis and expert",
+          "file": "./temp_uploads\\Understanding LLM Comprehensive overview and OpenAI API_Nfaoui (1).pdf"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "what is an llm?"
+    },
+    {
+      "role": "assistant",
+      "content": "Un LLM (Large Language Model) est un modèle de langage pouvant effectuer de nombreuses tâches de traitement du langage naturel (NLP). Selon les documents fournis, les LLMs peuvent performer \"des centaines de NLP tasks qu'ils n'ont pas été formés pour\" (E. Nfaoui, 20). \n\nComme exemple, un LLM peut réaliser simultanément plusieurs tâches telles que l'analyse de sentiment, la reconnaissance d'émotions et l'extraction d'entités (E. Nfaoui, 20). \n\nCependant, la définition précise d'un LLM n'est pas fournie dans les documents. Les informations disponibles se concentrent principalement sur les capacités et les applications des LLMs.",
+      "sources": [
+        {
+          "content": "(a) A flow diagram of Retrieval Augmented LLMs . The \nretriever extracts a similar context to the input and \nforwards it to the LLM either in simple language or \nencoded through Fusion -in-Decoder ( FiD). Depending \non the task, retrieval and generation may repeat \nmultiple times. (H. Naveed et al, 2023)",
+          "file": "./temp_uploads\\Understanding LLM Comprehensive overview and OpenAI API_Nfaoui (1).pdf"
+        },
+        {
+          "content": "LLMs can perform hundreds \nof NLP tasks they were not \ntrained for . \nExample: Brand Monitoring, \nkeep a close eye on your \nbrand’s reputation\nIn this example, the LLM  \nperforms 3 tasks at once:\n✓Sentiment Analysis\n✓Emotion recognition\n✓Entity extraction\nE. Nfaoui      20",
+          "file": "./temp_uploads\\Understanding LLM Comprehensive overview and OpenAI API_Nfaoui (1).pdf"
+        },
+        {
+          "content": "Ratios of various data sources in the pre -training data for existing LLMs\n(Wayne Xin Zhao et al., 2023)\nE. Nfaoui      21",
+          "file": "./temp_uploads\\Understanding LLM Comprehensive overview and OpenAI API_Nfaoui (1).pdf"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "api_provider": "groq",
+    "documents_loaded": true
+  }
+}

@@ -1,0 +1,8 @@
+sur 20 bits (5 digits hexa) est appelée adresse physique car elle
+correspond à la valeur envoyée réellement sur le bus d'adresses A0-A19.
+▪ l'adresse physique se calcule par :
+➢ Adresse physique = 16 x segment + offset
+➢ car le fait d'injecter 4 zéros en poids faible
+du segment revient à effectuer un
+décalage de 4 positions vers la gauche,
+c'est à dire une multiplication par 24 = 16.
